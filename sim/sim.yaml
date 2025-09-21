@@ -1,0 +1,4 @@
+top_module: tb_csr_encoder
+test_type: csr_test
+waveform: false
+do_file: none

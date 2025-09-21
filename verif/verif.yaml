@@ -1,0 +1,3 @@
+files:
+  - tb_csr_encoder.sv
+  # - tb_alu.sv

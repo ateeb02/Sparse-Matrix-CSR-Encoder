@@ -1,0 +1,3 @@
+files:
+  - csr_encoder.sv
+  # - alu.sv

@@ -1,0 +1,15 @@
+# Simulation outputs
+sim/runs/
+sim/work/
+*.log
+*.txt
+transcript
+*.wlf
+
+# Generated file lists
+design_files.txt
+verif_files.txt
+
+# OS junk
+Thumbs.db
+.DS_Store
